@@ -1,0 +1,56 @@
+{
+  "slides": [
+    {
+      "type": "content",
+      "title": "Sobre o Projeto",
+      "subtitle": "Características principais",
+      "content": [
+        "Interface moderna e intuitiva",
+        "Transições suaves entre slides",
+        "Efeitos visuais de fundo",
+        "Totalmente responsivo"
+      ],
+      "image": null
+    },
+    {
+      "type": "content",
+      "title": "Tecnologias Utilizadas",
+      "subtitle": "Stack moderno de desenvolvimento",
+      "content": [
+        "React 18 com Hooks",
+        "Framer Motion para animações",
+        "React Router para navegação",
+        "Express.js no backend"
+      ],
+      "image": null
+    },
+    {
+      "type": "content",
+      "title": "apresentaodasdasdasd",
+      "subtitle": "FCamara - Consultoria Digital",
+      "content": [
+        "Sistema moderno de apresentaçõessdsds",
+        "Design responsivo e animado"
+      ]
+    },
+    {
+      "type": "long-text",
+      "title": "Texto Longo",
+      "subtitle": "Exemplo de slide com texto extenso",
+      "longText": "Este é um exemplo de slide com texto longo. Aqui você pode adicionar parágrafos completos de informação que serão exibidos de forma organizada e legível. O sistema permite que você apresente conteúdo mais detalhado quando necessário, mantendo sempre a estética e a legibilidade da apresentação."
+    },
+    {
+      "type": "closing",
+      "title": "Obrigado!",
+      "subtitle": "FCamara - Transformando ideias em realidade",
+      "content": [
+        "www.fcamara.com.br",
+        "contato@fcamara.com.br"
+      ]
+    }
+  ],
+  "config": {
+    "logoPath": "/assets/fcamara-logo-branco.png",
+    "showLogo": true
+  }
+}

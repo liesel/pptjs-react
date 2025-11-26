@@ -1,0 +1,8 @@
+.wavy-line {
+  margin: 16px 0;
+  opacity: 0.8;
+}
+
+.wavy-line svg {
+  display: block;
+}
